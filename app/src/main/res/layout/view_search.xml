@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_item" android:elevation="2dp" android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12dp" android:paddingRight="12dp">
+    <ImageView android:layout_width="26dp" android:layout_height="26dp" android:importantForAccessibility="no" android:src="@drawable/ic_search" />
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="8dp" android:background="@null" android:imeOptions="actionDone" android:inputType="text" android:textColor="@color/ink" android:textSize="13sp" />
+</LinearLayout>

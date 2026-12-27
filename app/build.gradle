@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.eduerp.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.eduerp.app'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        // Change this to your server address
+        buildConfigField 'String', 'BASE_URL', '"http://10.0.2.2:8080/api/"'
+    }
+    buildFeatures { 
+        buildConfig true
+        viewBinding true 
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.8.7'
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+}

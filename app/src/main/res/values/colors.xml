@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#5B4CF0</color>
+    <color name="ink">#161A35</color>
+    <color name="muted">#737A99</color>
+    <color name="bg">#F4F5FC</color>
+    <color name="card">#FFFFFF</color>
+    <color name="line">#ECEEF8</color>
+    <color name="danger">#C81E3C</color>
+    <color name="ok">#0B8A5C</color>
+    <color name="grad_start">#4F46E5</color>
+    <color name="grad_mid">#7C5CF6</color>
+    <color name="grad_end">#A366F7</color>
+</resources>
